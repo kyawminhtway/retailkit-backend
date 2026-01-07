@@ -1,0 +1,33 @@
+model AppUser {
+  id                            Int                         @id @default(autoincrement())
+  active                        Boolean                     @default(true)
+  username                      String                      @unique
+  password                      String
+  name                          String
+  createdAt                     DateTime?
+  updatedAt                     DateTime?
+  accessTokens                  AccessToken[]              @relation("AccessToken_user")
+  refreshTokens                 RefreshToken[]             @relation("RefreshToken_user")
+}
+
+model AccessToken {
+  id                            Int                         @id @default(autoincrement())
+  active                        Boolean                     @default(true)
+  value                         String                      @unique
+  expirationDate                DateTime
+  userID                        Int
+  user                          AppUser                     @relation("AccessToken_user", fields: [userID], references: [id])
+  createdAt                     DateTime?
+  updatedAt                     DateTime?
+}
+
+model RefreshToken {
+  id                            Int                         @id @default(autoincrement())
+  active                        Boolean                     @default(true)
+  value                         String                      @unique
+  expirationDate                DateTime
+  userID                        Int
+  user                          AppUser                     @relation("RefreshToken_user", fields: [userID], references: [id])
+  createdAt                     DateTime?
+  updatedAt                     DateTime?
+}

@@ -1,0 +1,54 @@
+{
+  "name": "retailkit-backend",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "nodemon ./src/index.ts",
+    "migrate": "npx prisma migrate dev --name=${npm_config_name}"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyawminhtway/retailkit-backend.git"
+  },
+  "keywords": [
+    "ERP",
+    "POS",
+    "Retail"
+  ],
+  "author": "Kyaw Min Htwe",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kyawminhtway/retailkit-backend/issues"
+  },
+  "homepage": "https://github.com/kyawminhtway/retailkit-backend#readme",
+  "description": "",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.0.1",
+    "@prisma/client": "^6.19.0",
+    "bcrypt": "^6.0.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "luxon": "^3.7.2",
+    "prisma": "^6.19.0",
+    "uninstall": "^0.0.0",
+    "uuid": "^13.0.0",
+    "winston": "^3.18.3",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/compression": "^1.8.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

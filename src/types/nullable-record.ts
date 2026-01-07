@@ -1,0 +1,1 @@
+export type NullableRecord<Record> = Record | null;

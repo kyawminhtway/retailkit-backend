@@ -1,0 +1,6 @@
+enum SYSTEM_CONSTANTS {
+    ACCESS_TOKEN_LIFE = 3,
+    REFRESH_TOKEN_LIFE = 3,
+}
+
+export default SYSTEM_CONSTANTS;
